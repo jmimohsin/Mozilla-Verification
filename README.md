@@ -1,2 +1,2 @@
 # Mozilla-Verification
-OK
+mozilla-site-verification=80045956b45c6f9da2608917344e7b89
